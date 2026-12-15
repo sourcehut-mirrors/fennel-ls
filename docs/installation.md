@@ -102,6 +102,7 @@ name = "fennel"
 scope = "source.fennel"
 file-types = ["fnl"]
 language-servers = ["fennel-ls"]
+roots = ["flsproject.fnl"]
 ```
 
 If you have `fnlfmt` you can also add this to the `[[language]]` section:
